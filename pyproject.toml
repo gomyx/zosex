@@ -1,0 +1,4 @@
+[project]
+name = "zosex"
+version = "0.1.0"
+description = "zosex - user root for Dockerfiles, in Python"
